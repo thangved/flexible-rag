@@ -1,6 +1,6 @@
 [project]
 name = "flexible-rag"
-version = "2.1.2"
+version = "2.2.0"
 description = "Flexible RAG"
 readme = "README.md"
 requires-python = ">=3.11,<3.15"

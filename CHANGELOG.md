@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.0](https://github.com/thangved/flexible-rag/compare/v2.1.2...v2.2.0) (2026-12-22)
+
+
+### Features
+
+* **changes:** Thêm chức năng mới cho việc xử lý dữ liệu ([6cafda7](https://github.com/thangved/flexible-rag/commit/6cafda7cb84e915e15c3f105583fc16daae4245c))
+
 ## [2.1.2](https://github.com/thangved/flexible-rag/compare/v2.1.1...v2.1.2) (2026-07-30)
 
 
